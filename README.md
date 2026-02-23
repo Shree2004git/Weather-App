@@ -53,4 +53,4 @@ https://openweathermap.org/api
 
 ## 👩‍💻 Author
 
-Shree Rajalakshmi
+Shree Rajalakshmi R
